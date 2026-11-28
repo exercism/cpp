@@ -25,7 +25,7 @@ jobs:
       run: |
         cmake -G Ninja .
         cmake --build . -- test_hello-world
-        cmake --build .
+        cmake --build . --parallel
       env:
         CXX: ${{ matrix.compiler }}
 
@@ -47,7 +47,7 @@ jobs:
       run: |
         cmake -G Ninja .
         cmake --build . -- test_hello-world
-        cmake --build .
+        cmake --build . --parallel
       env:
         CXX: ${{ matrix.compiler }}
     - name: Run tests without common Catch
@@ -55,7 +55,7 @@ jobs:
       run: |
         cmake -G Ninja -DEXERCISM_COMMON_CATCH=OFF .
         cmake --build . -- test_hello-world
-        cmake --build .
+        cmake --build . --parallel
       env:
         CXX: ${{ matrix.compiler }}
 
@@ -73,7 +73,7 @@ jobs:
         rm exercises/practice/meetup -r
         cmake .
         cmake --build . -- test_hello-world
-        cmake --build .
+        cmake --build . --parallel
 
   mac:
     name: MacOS
@@ -87,7 +87,7 @@ jobs:
       run: |
         cmake .
         cmake --build . -- test_hello-world
-        cmake --build .
+        cmake --build . --parallel
 
   tests:
     name: Tests
