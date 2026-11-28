@@ -1,3 +1,4 @@
+#include <array>
 #include <queue>
 #include <string>
 #include <vector>
@@ -6,11 +7,11 @@
 
 namespace connect {
 
-static const int dx[6] = {-1, -1, 0, 0, 1, 1};
-static const int dy[6] = {0, 1, -1, 1, 0, -1};
+constexpr std::array<int, 6> dx = {-1, -1, 0, 0, 1, 1};
+constexpr std::array<int, 6> dy = {0, 1, -1, 1, 0, -1};
 
 std::string winner(const std::vector<std::string>& board) {
-    int n = board.size();
+    const int n = board.size();
     if (n == 0) return "";
 
     std::vector<std::vector<char>> grid(n);
@@ -21,9 +22,9 @@ std::string winner(const std::vector<std::string>& board) {
             }
         }
     }
-    int m = grid[0].size();
+    const int m = grid[0].size();
 
-    auto bfs = [&](char player) {
+    const auto bfs = [&](char player) {
         std::vector<std::vector<bool>> vis(n, std::vector<bool>(m, false));
         std::queue<std::pair<int, int>> q;
 
@@ -44,15 +45,15 @@ std::string winner(const std::vector<std::string>& board) {
         }
 
         while (!q.empty()) {
-            auto [x, y] = q.front();
+            const auto [x, y] = q.front();
             q.pop();
             if ((player == 'X' && y == m - 1) ||
                 (player == 'O' && x == n - 1)) {
                 return true;
             }
             for (int d = 0; d < 6; ++d) {
-                int nx = x + dx[d];
-                int ny = y + dy[d];
+                const int nx = x + dx[d];
+                const int ny = y + dy[d];
                 if (nx >= 0 && nx < n && ny >= 0 && ny < m && !vis[nx][ny] &&
                     grid[nx][ny] == player) {
                     vis[nx][ny] = true;
