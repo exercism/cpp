@@ -1,0 +1,51 @@
+{
+  "inputs": {
+    "declared_files": {
+      "solution": [
+        "crypto_square.cpp",
+        "crypto_square.h"
+      ],
+      "test": [
+        "crypto_square_test.cpp"
+      ],
+      "example": [
+        ".meta/example.cpp",
+        ".meta/example.h"
+      ]
+    },
+    "checker": "tools/course_checks/r20-t058.py",
+    "doc": "docs/maintenance/crypto-square.md",
+    "cmake_flag": "-DEXERCISM_RUN_ALL_TESTS=ON"
+  },
+  "expected_cases": 8,
+  "tests_toml_enabled": 8,
+  "metadata_checks": {
+    "real_config": {
+      "exit_code": 0,
+      "output": "OK: every file declared in /Users/dakshchaudhary/cpp/exercises/practice/crypto-square/.meta/config.json exists inside the exercise"
+    },
+    "missing_reference": {
+      "exit_code": 1,
+      "expected_reason": "files.example: '.meta/example.cpp' does not exist"
+    },
+    "missing_test": {
+      "exit_code": 1,
+      "expected_reason": "files.test: 'crypto_square_test.cpp' does not exist"
+    },
+    "outside_exercise": {
+      "exit_code": 1,
+      "expected_reason": "files.example: '../outside.txt' escapes the exercise folder"
+    }
+  },
+  "reference_build": {
+    "exit_code": 0,
+    "expected_cases": 8,
+    "actual_cases": 8,
+    "assertions": 8,
+    "named_cases": {
+      "empty plaintext results in an empty ciphertext": "passed",
+      "normalization results in empty plaintext": "passed",
+      "Lowercase": "passed"
+    }
+  }
+}
