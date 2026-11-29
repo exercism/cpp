@@ -1,0 +1,13 @@
+$ cmake --version
+cmake version 4.5.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+
+$ g++ --version
+Apple clang version 21.0.0 (clang-2100.3.34.2)
+Target: arm64-apple-darwin27.2.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+
+$ /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 --version
+Python 3.14.7
