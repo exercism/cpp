@@ -70,7 +70,7 @@ jobs:
       shell: bash
       run: |
         cmake ${{ matrix.cmake-args }} .
-        cmake --build . -- test_hello-world
+        cmake --build . --target test_hello-world
         cmake --build . --parallel
       env:
         CXX: ${{ matrix.compiler }}
