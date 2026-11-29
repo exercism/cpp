@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "reference_files": {
+      "allergies.cpp": "exercises/practice/allergies/.meta/example.cpp",
+      "allergies.h": "exercises/practice/allergies/.meta/example.h"
+    },
+    "alternative_files": {
+      "allergies.cpp": "work/R20-T056/alternative.cpp",
+      "allergies.h": "exercises/practice/allergies/.meta/example.h"
+    },
+    "cmake_flag": "-DEXERCISM_RUN_ALL_TESTS=ON"
+  },
+  "expected_cases": 50,
+  "results": [
+    {
+      "label": "reference",
+      "exit_code": 0,
+      "expected_cases": 50,
+      "actual_cases": 50,
+      "assertions": 50
+    },
+    {
+      "label": "alternative",
+      "exit_code": 0,
+      "expected_cases": 50,
+      "actual_cases": 50,
+      "assertions": 50
+    }
+  ]
+}
