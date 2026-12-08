@@ -31,7 +31,7 @@ bool eq3 = 2 == 3; // false, integer comparison
 
 bool eq4 = 2.1 != 2.2; // true, float comparison
 
-bool eq5 = "hello" == "hello"; // true, string comparison
+bool eq5 = std::string{"hello"} == "hello"; // true, string comparison. Note "hello" is a string literal, not a string
 ```
 
 The other operators check if one value is greater than (`>`), greater or equal to (`>=`), less than (`<`), and less or equal to (`<=`) to another value.
@@ -43,7 +43,7 @@ bool eq6 = 2 > 3; // false, integer comparison
 
 bool eq7 = 1.2 < 1.3; // true, float comparison
 
-bool eq8 = "Hello" < "World"; // true, string comparison
+bool eq8 = std::string{"Hello"} < "World"; // true, string comparison
 ```
 
 ## If Statements
