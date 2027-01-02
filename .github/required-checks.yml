@@ -12,5 +12,6 @@ checks:
   - Pre-commit checks
   - configlet / configlet
   - i18n / completeness
+  - test-runner / test-runner
   - Tests
   - Validate required checks
